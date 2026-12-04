@@ -1,0 +1,20 @@
+{
+  "name": "pyannote_audio",
+  "package": "pyannote-audio",
+  "version": "1.0.0",
+  "title": "مكتبة pyannote_audio — مكتبة pyannote للغة APL للغة APL",
+  "description": "مكتبة pyannote للغة APL. كلمات عربية للغة APL تلف حزمة pyannote.",
+  "entry": "pyannote_audio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyannote-audio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyannote_audio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyannote_audio"
+}
